@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Financeiro",
+    "slug": "financeiro-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#5B5FEF"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#5B5FEF"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
